@@ -1,0 +1,4 @@
+wwwroot\app.js
+wwwroot\index.html
+C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\wwwroot\app.js
+C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\wwwroot\index.html

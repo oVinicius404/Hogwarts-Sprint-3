@@ -1,6 +1,0 @@
-@Hogwarts_Acadêmico_HostAddress = http://localhost:5278
-
-GET {{Hogwarts_Acadêmico_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
