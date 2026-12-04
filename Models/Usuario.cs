@@ -16,4 +16,4 @@ namespace Hogwarts_Academico.Models
         [Required]
         public string Cargo { get; set; } = "Admin"; 
     }
-}
+}   

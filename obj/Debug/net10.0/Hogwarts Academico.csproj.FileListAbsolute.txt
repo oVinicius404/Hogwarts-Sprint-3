@@ -143,5 +143,6 @@ C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\bin\Debu
 C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\bin\Debug\net10.0\Hogwarts Academico.pdb
 C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\obj\Debug\net10.0\Hogwarts Academico.genruntimeconfig.cache
 C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\obj\Debug\net10.0\ref\Hogwarts Academico.dll
-C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\obj\Debug\net10.0\compressed\ytapwsrozp-{0}-yqscb2yp9i-yqscb2yp9i.gz
-C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\obj\Debug\net10.0\compressed\ri6ax9x4qg-{0}-ydev1yzmk4-ydev1yzmk4.gz
+C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\obj\Debug\net10.0\compressed\ri6ax9x4qg-{0}-pm14btfyx8-pm14btfyx8.gz
+C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\obj\Debug\net10.0\compressed\sxect93trv-{0}-r2bpftxpis-r2bpftxpis.gz
+C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\obj\Debug\net10.0\compressed\ytapwsrozp-{0}-0hbnim7lsz-0hbnim7lsz.gz

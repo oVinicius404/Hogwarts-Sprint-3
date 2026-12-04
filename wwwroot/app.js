@@ -1,6 +1,5 @@
 const API_URL = '/api';
 
-// Verifica se já existe um token salvo ao abrir a página
 document.addEventListener('DOMContentLoaded', () => {
     const token = localStorage.getItem('jwt_hogwarts');
     if (token) {
@@ -9,17 +8,15 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// Exibe alertas visuais do Bootstrap
 function mostrarAlerta(mensagem, tipo = 'success') {
     const alerta = document.getElementById('alerta');
-    alerta.className = `alert alert-${tipo}`;
+    alerta.className = `alerta alerta-${tipo}`;
     alerta.textContent = mensagem;
-    alerta.classList.remove('d-none');
+    alerta.classList.remove('oculto');
 
-    setTimeout(() => alerta.classList.add('d-none'), 4000);
+    setTimeout(() => alerta.classList.add('oculto'), 4000);
 }
 
-// Registrar novo usuário (POST /api/auth/registrar)
 async function registrarUsuario() {
     const nomeDeUsuario = document.getElementById('authUsuario').value.trim();
     const senha = document.getElementById('authSenha').value.trim();
@@ -43,7 +40,6 @@ async function registrarUsuario() {
     }
 }
 
-// Login e obtenção do Token JWT (POST /api/auth/login)
 document.getElementById('formAuth').addEventListener('submit', async (e) => {
     e.preventDefault();
 
@@ -68,19 +64,18 @@ document.getElementById('formAuth').addEventListener('submit', async (e) => {
 });
 
 function mostrarPainel() {
-    document.getElementById('telaAuth').classList.add('d-none');
-    document.getElementById('telaSistema').classList.remove('d-none');
-    document.getElementById('btnSair').classList.remove('d-none');
+    document.getElementById('telaAuth').classList.add('oculto');
+    document.getElementById('telaSistema').classList.remove('oculto');
+    document.getElementById('btnSair').classList.remove('oculto');
 }
 
 function logout() {
     localStorage.removeItem('jwt_hogwarts');
-    document.getElementById('telaAuth').classList.remove('d-none');
-    document.getElementById('telaSistema').classList.add('d-none');
-    document.getElementById('btnSair').classList.add('d-none');
+    document.getElementById('telaAuth').classList.remove('oculto');
+    document.getElementById('telaSistema').classList.add('oculto');
+    document.getElementById('btnSair').classList.add('oculto');
 }
 
-// Retorna os cabeçalhos com o Token JWT
 function getHeadersAuth() {
     return {
         'Content-Type': 'application/json',
@@ -88,7 +83,6 @@ function getHeadersAuth() {
     };
 }
 
-// Listar professores na tabela (GET /api/professores)
 async function carregarProfessores() {
     const resposta = await fetch(`${API_URL}/professores`, {
         headers: getHeadersAuth()
@@ -114,19 +108,18 @@ async function carregarProfessores() {
             <tr>
                 <td>${prof.id}</td>
                 <td><strong>${prof.nome}</strong></td>
-                <td><span class="badge bg-secondary">${prof.casa}</span></td>
+                <td><span class="etiqueta-casa">${prof.casa}</span></td>
                 <td>${prof.materia}</td>
                 <td>${salarioFormatado}</td>
-                <td class="text-end">
-                    <button class="btn btn-sm btn-warning me-1" onclick="prepararEdicao(${prof.id}, '${prof.nome}', '${prof.casa}', '${prof.materia}', ${prof.salario})">Editar</button>
-                    <button class="btn btn-sm btn-danger" onclick="deletarProfessor(${prof.id})">Excluir</button>
+                <td class="texto-direita">
+                    <button class="botao botao-pequeno botao-editar" onclick="prepararEdicao(${prof.id}, '${prof.nome}', '${prof.casa}', '${prof.materia}', ${prof.salario})">Editar</button>
+                    <button class="botao botao-pequeno botao-excluir" onclick="deletarProfessor(${prof.id})">Excluir</button>
                 </td>
             </tr>
         `;
     });
 }
 
-// Cadastrar (POST) ou Atualizar (PUT) Professor
 document.getElementById('formProfessor').addEventListener('submit', async (e) => {
     e.preventDefault();
 
@@ -157,7 +150,6 @@ document.getElementById('formProfessor').addEventListener('submit', async (e) =>
     }
 });
 
-// Preenche o formulário para edição
 function prepararEdicao(id, nome, casa, materia, salario) {
     document.getElementById('professorId').value = id;
     document.getElementById('nome').value = nome;
@@ -167,7 +159,7 @@ function prepararEdicao(id, nome, casa, materia, salario) {
 
     document.getElementById('tituloForm').textContent = `Editando Professor #${id}`;
     document.getElementById('btnSalvar').textContent = 'Atualizar Professor';
-    document.getElementById('btnCancelarEdicao').classList.remove('d-none');
+    document.getElementById('btnCancelarEdicao').classList.remove('oculto');
 }
 
 function limparFormulario() {
@@ -175,10 +167,9 @@ function limparFormulario() {
     document.getElementById('professorId').value = '';
     document.getElementById('tituloForm').textContent = 'Cadastrar Professor';
     document.getElementById('btnSalvar').textContent = 'Salvar Professor';
-    document.getElementById('btnCancelarEdicao').classList.add('d-none');
+    document.getElementById('btnCancelarEdicao').classList.add('oculto');
 }
 
-// Excluir professor (DELETE /api/professores/{id})
 async function deletarProfessor(id) {
     if (!confirm('Tem certeza que deseja remover este professor de Hogwarts?')) return;
 

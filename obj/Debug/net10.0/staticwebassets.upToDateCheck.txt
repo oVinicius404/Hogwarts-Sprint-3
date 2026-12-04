@@ -1,4 +1,7 @@
-wwwroot\app.js
+wwwroot\img\HogLogo.png
 wwwroot\index.html
-C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\wwwroot\app.js
+wwwroot\style.css
+wwwroot\app.js
 C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\wwwroot\index.html
+C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\wwwroot\style.css
+C:\Users\232.001625\source\repos\Hogwarts Acadêmico\Hogwarts Academico\wwwroot\app.js

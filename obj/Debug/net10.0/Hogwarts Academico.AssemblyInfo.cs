@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Hogwarts Academico")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f96d55e58025e61ae69798298f8ae3e4681b86a9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+391fa50143854f246aa8ed420175d6b0933d0273")]
 [assembly: System.Reflection.AssemblyProductAttribute("Hogwarts Academico")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Hogwarts Academico")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
